@@ -3,6 +3,6 @@
   "type": "module",
   "private": true,
   "dependencies": {
-    "node-html-parser": "^7.1.0"
+    "node-html-parser": "^9.0.23"
   }
 }

@@ -1,10 +1,10 @@
 {
-  "generated": "2026-05-24T14:01:43.956Z",
+  "generated": "2026-12-26T17:32:57.784Z",
   "stats": {
-    "pagesCrawled": 195,
-    "githubRepos": 27,
-    "nodes": 29,
-    "edges": 45
+    "pagesCrawled": 207,
+    "githubRepos": 31,
+    "nodes": 34,
+    "edges": 53
   },
   "nodes": [
     {
@@ -72,6 +72,86 @@
       "favId": "fav-gmail"
     },
     {
+      "id": "repo-pennyquest2",
+      "label": "PennyQuest2",
+      "category": "web",
+      "desc": "PennyQuest2",
+      "url": "https://github.com/DavidKozdra/PennyQuest2",
+      "favId": "fav-github",
+      "stars": 0,
+      "language": "JavaScript"
+    },
+    {
+      "id": "repo-pennyquest",
+      "label": "PennyQuest",
+      "category": "web",
+      "desc": "penny collection game",
+      "url": "https://pennyquest.davidkozdra.workers.dev/",
+      "favId": "fav-github",
+      "stars": 0,
+      "language": "JavaScript"
+    },
+    {
+      "id": "repo-davidkozdra-com",
+      "label": "davidkozdra.com",
+      "category": "web",
+      "desc": "My Personal Webpage ",
+      "url": "https://davidkozdra.com/",
+      "favId": "fav-github",
+      "stars": 2,
+      "language": "JavaScript"
+    },
+    {
+      "id": "repo-bargain-quest",
+      "label": "Bargain\nQuest",
+      "category": "web",
+      "desc": "web game ",
+      "url": "https://github.com/DavidKozdra/Bargain-Quest",
+      "favId": "fav-github",
+      "stars": 0,
+      "language": "JavaScript"
+    },
+    {
+      "id": "repo-neo-nyke",
+      "label": "Neo\nNyke",
+      "category": "web",
+      "desc": "game rougelike",
+      "url": "https://github.com/DavidKozdra/Neo-Nyke",
+      "favId": "fav-github",
+      "stars": 0,
+      "language": "JavaScript"
+    },
+    {
+      "id": "repo-wintest",
+      "label": "WinTest",
+      "category": "web",
+      "desc": "Chrome extension for website testing across zoom and screen size",
+      "url": "https://chromewebstore.google.com/detail/wintest/ckgcnleaajonjljmfbamgpffiemninbe",
+      "favId": "fav-github",
+      "stars": 1,
+      "language": "JavaScript"
+    },
+    {
+      "id": "repo-gitpulse",
+      "label": "GitPulse",
+      "category": "web",
+      "desc": "a chrome extension to inform users of the activity of repo links before you click them.",
+      "url": "https://chromewebstore.google.com/detail/gitpulse/fiamhceclfnbckgpnmpkhldgbdhiamhg",
+      "favId": "fav-github",
+      "stars": 3,
+      "language": "JavaScript"
+    },
+    {
+      "id": "repo-yeshua",
+      "label": "Yeshua",
+      "category": "web",
+      "desc": "Offline Bible App",
+      "url": "https://readyeshua.com",
+      "favId": "fav-github",
+      "stars": 0,
+      "language": "JavaScript"
+    },
+    {
       "id": "repo-davidkozdra-github-io",
       "label": "DavidKozdra.github.io",
       "category": "web",
@@ -102,26 +182,6 @@
       "language": "JavaScript"
     },
     {
-      "id": "repo-davidkozdra-com",
-      "label": "davidkozdra.com",
-      "category": "web",
-      "desc": "My Personal Webpage ",
-      "url": "https://davidkozdra.com/",
-      "favId": "fav-github",
-      "stars": 2,
-      "language": "HTML"
-    },
-    {
-      "id": "repo-yeshua",
-      "label": "Yeshua",
-      "category": "web",
-      "desc": "Offline Bible App",
-      "url": "https://readyeshua.com",
-      "favId": "fav-github",
-      "stars": 0,
-      "language": "JavaScript"
-    },
-    {
       "id": "repo-vsc-pixelarttheme",
       "label": "VSC\nPixelArtTheme",
       "category": "web",
@@ -130,36 +190,6 @@
       "favId": "fav-github",
       "stars": 2,
       "language": "Shell"
-    },
-    {
-      "id": "repo-gitpulse",
-      "label": "GitPulse",
-      "category": "web",
-      "desc": "a chrome extension to inform users of the activity of repo links before you click them.",
-      "url": "https://chromewebstore.google.com/detail/gitpulse/fiamhceclfnbckgpnmpkhldgbdhiamhg",
-      "favId": "fav-github",
-      "stars": 3,
-      "language": "JavaScript"
-    },
-    {
-      "id": "repo-bargain-quest",
-      "label": "Bargain\nQuest",
-      "category": "web",
-      "desc": "web game ",
-      "url": "https://github.com/DavidKozdra/Bargain-Quest",
-      "favId": "fav-github",
-      "stars": 0,
-      "language": "JavaScript"
-    },
-    {
-      "id": "repo-wintest",
-      "label": "WinTest",
-      "category": "web",
-      "desc": "Chrome extension for website testing across zoom and screen size",
-      "url": "https://chromewebstore.google.com/detail/wintest/ckgcnleaajonjljmfbamgpffiemninbe",
-      "favId": "fav-github",
-      "stars": 1,
-      "language": "JavaScript"
     },
     {
       "id": "repo-koz-game-engine",
@@ -172,11 +202,47 @@
       "language": "JavaScript"
     },
     {
-      "id": "disc-magentaautumn-itch-io-bargain-quest",
-      "label": "Bargain-Quest by Magenta Autumn",
+      "id": "disc-magentaautumn-itch-io-bear-penny-2",
+      "label": "Bear Penny 2 : Raymond’s Penny Q",
+      "category": "game",
+      "desc": "CRACK OPEN",
+      "url": "https://magentaautumn.itch.io/bear-penny-2",
+      "favId": "fav-itchio",
+      "isDiscovered": true
+    },
+    {
+      "id": "disc-github-com-DavidKozdra-GitPulse",
+      "label": "GitHub - DavidKozdra/GitPulse: a",
+      "category": "web",
+      "desc": "a chrome extension to inform users of the activity of repo links before you click them. - DavidKozdra/GitPulse",
+      "url": "https://github.com/DavidKozdra/GitPulse",
+      "favId": "fav-github",
+      "isDiscovered": true
+    },
+    {
+      "id": "disc-github-com-DavidKozdra-davidkozdra-com",
+      "label": "GitHub - DavidKozdra/davidkozdra",
+      "category": "web",
+      "desc": "My Personal Webpage . Contribute to DavidKozdra/davidkozdra.com development by creating an account on GitHub.",
+      "url": "https://github.com/DavidKozdra/davidkozdra.com",
+      "favId": "fav-github",
+      "isDiscovered": true
+    },
+    {
+      "id": "disc-magentaautumn-itch-io-hive-mind-nebula",
+      "label": "Hive Mind Nebula by Magenta Autu",
+      "category": "game",
+      "desc": "Space game where space factions fight for dominance.",
+      "url": "https://magentaautumn.itch.io/hive-mind-nebula",
+      "favId": "fav-itchio",
+      "isDiscovered": true
+    },
+    {
+      "id": "disc-magentaautumn-itch-io-neonyke",
+      "label": "Neo-Nyke by Magenta Autumn",
       "category": "game",
       "desc": "Discovered at magentaautumn.itch.io",
-      "url": "https://magentaautumn.itch.io/bargain-quest",
+      "url": "https://magentaautumn.itch.io/neonyke",
       "favId": "fav-itchio",
       "isDiscovered": true
     },
@@ -186,6 +252,15 @@
       "category": "game",
       "desc": "NO Code Visual Novels",
       "url": "https://magentaautumn.itch.io/shos-engine",
+      "favId": "fav-itchio",
+      "isDiscovered": true
+    },
+    {
+      "id": "disc-magentaautumn-itch-io-bargain-quest",
+      "label": "Bargain-Quest by Magenta Autumn",
+      "category": "game",
+      "desc": "Discovered at magentaautumn.itch.io",
+      "url": "https://magentaautumn.itch.io/bargain-quest",
       "favId": "fav-itchio",
       "isDiscovered": true
     },
@@ -208,11 +283,11 @@
       "isDiscovered": true
     },
     {
-      "id": "disc-magentaautumn-itch-io-hive-mind-nebula",
-      "label": "Hive Mind Nebula by Magenta Autu",
+      "id": "disc-magentaautumn-itch-io-universal-truth",
+      "label": "Universal Truth by Magenta Autum",
       "category": "game",
-      "desc": "Space game where space factions fight for dominance.",
-      "url": "https://magentaautumn.itch.io/hive-mind-nebula",
+      "desc": "Buy Planets , Sell beings, Earn!",
+      "url": "https://magentaautumn.itch.io/universal-truth",
       "favId": "fav-itchio",
       "isDiscovered": true
     },
@@ -226,29 +301,11 @@
       "isDiscovered": true
     },
     {
-      "id": "disc-magentaautumn-itch-io-universal-truth",
-      "label": "Universal Truth by Magenta Autum",
-      "category": "game",
-      "desc": "Buy Planets , Sell beings, Earn!",
-      "url": "https://magentaautumn.itch.io/universal-truth",
-      "favId": "fav-itchio",
-      "isDiscovered": true
-    },
-    {
-      "id": "disc-github-com-DavidKozdra-davidkozdra-com",
-      "label": "GitHub - DavidKozdra/davidkozdra",
+      "id": "disc-github-com-DavidKozdra-PasswordValut",
+      "label": "GitHub - DavidKozdra/PasswordVau",
       "category": "web",
-      "desc": "My Personal Webpage . Contribute to DavidKozdra/davidkozdra.com development by creating an account on GitHub.",
-      "url": "https://github.com/DavidKozdra/davidkozdra.com",
-      "favId": "fav-github",
-      "isDiscovered": true
-    },
-    {
-      "id": "disc-github-com-DavidKozdra-GitPulse",
-      "label": "GitHub - DavidKozdra/GitPulse: a",
-      "category": "web",
-      "desc": "a chrome extension to inform users of the activity of repo links before you click them. - DavidKozdra/GitPulse",
-      "url": "https://github.com/DavidKozdra/GitPulse",
+      "desc": "WPF password security system postgres. Contribute to DavidKozdra/PasswordVault development by creating an account on GitHub.",
+      "url": "https://github.com/DavidKozdra/PasswordValut",
       "favId": "fav-github",
       "isDiscovered": true
     },
@@ -258,15 +315,6 @@
       "category": "web",
       "desc": "Contribute to DamienJK/Pocket--Chiropractor development by creating an account on GitHub.",
       "url": "https://github.com/DamienJK/Pocket--Chiropractor",
-      "favId": "fav-github",
-      "isDiscovered": true
-    },
-    {
-      "id": "disc-github-com-DavidKozdra-PasswordValut",
-      "label": "GitHub - DavidKozdra/PasswordVau",
-      "category": "web",
-      "desc": "WPF password security system postgres. Contribute to DavidKozdra/PasswordVault development by creating an account on GitHub.",
-      "url": "https://github.com/DavidKozdra/PasswordValut",
       "favId": "fav-github",
       "isDiscovered": true
     }
@@ -314,6 +362,38 @@
     },
     {
       "f": "github",
+      "g": "repo-pennyquest2"
+    },
+    {
+      "f": "github",
+      "g": "repo-pennyquest"
+    },
+    {
+      "f": "github",
+      "g": "repo-davidkozdra-com"
+    },
+    {
+      "f": "github",
+      "g": "repo-bargain-quest"
+    },
+    {
+      "f": "github",
+      "g": "repo-neo-nyke"
+    },
+    {
+      "f": "github",
+      "g": "repo-wintest"
+    },
+    {
+      "f": "github",
+      "g": "repo-gitpulse"
+    },
+    {
+      "f": "github",
+      "g": "repo-yeshua"
+    },
+    {
+      "f": "github",
       "g": "repo-davidkozdra-github-io"
     },
     {
@@ -326,27 +406,7 @@
     },
     {
       "f": "github",
-      "g": "repo-davidkozdra-com"
-    },
-    {
-      "f": "github",
-      "g": "repo-yeshua"
-    },
-    {
-      "f": "github",
       "g": "repo-vsc-pixelarttheme"
-    },
-    {
-      "f": "github",
-      "g": "repo-gitpulse"
-    },
-    {
-      "f": "github",
-      "g": "repo-bargain-quest"
-    },
-    {
-      "f": "github",
-      "g": "repo-wintest"
     },
     {
       "f": "github",
@@ -358,10 +418,46 @@
     },
     {
       "f": "itchio",
-      "g": "disc-magentaautumn-itch-io-bargain-quest"
+      "g": "disc-magentaautumn-itch-io-bear-penny-2"
     },
     {
-      "f": "disc-magentaautumn-itch-io-bargain-quest",
+      "f": "disc-magentaautumn-itch-io-bear-penny-2",
+      "g": "oldsite"
+    },
+    {
+      "f": "github",
+      "g": "disc-github-com-DavidKozdra-GitPulse"
+    },
+    {
+      "f": "disc-github-com-DavidKozdra-GitPulse",
+      "g": "oldsite"
+    },
+    {
+      "f": "github",
+      "g": "disc-github-com-DavidKozdra-davidkozdra-com"
+    },
+    {
+      "f": "disc-github-com-DavidKozdra-davidkozdra-com",
+      "g": "main"
+    },
+    {
+      "f": "disc-github-com-DavidKozdra-davidkozdra-com",
+      "g": "oldsite"
+    },
+    {
+      "f": "itchio",
+      "g": "disc-magentaautumn-itch-io-hive-mind-nebula"
+    },
+    {
+      "f": "disc-magentaautumn-itch-io-hive-mind-nebula",
+      "g": "oldsite"
+    },
+    {
+      "f": "itchio",
+      "g": "disc-magentaautumn-itch-io-neonyke"
+    },
+    {
+      "f": "disc-magentaautumn-itch-io-neonyke",
       "g": "oldsite"
     },
     {
@@ -371,6 +467,18 @@
     {
       "f": "disc-magentaautumn-itch-io-shos-engine",
       "g": "oldsite"
+    },
+    {
+      "f": "itchio",
+      "g": "disc-magentaautumn-itch-io-bargain-quest"
+    },
+    {
+      "f": "disc-magentaautumn-itch-io-bargain-quest",
+      "g": "oldsite"
+    },
+    {
+      "f": "disc-magentaautumn-itch-io-bargain-quest",
+      "g": "main"
     },
     {
       "f": "itchio",
@@ -394,10 +502,10 @@
     },
     {
       "f": "itchio",
-      "g": "disc-magentaautumn-itch-io-hive-mind-nebula"
+      "g": "disc-magentaautumn-itch-io-universal-truth"
     },
     {
-      "f": "disc-magentaautumn-itch-io-hive-mind-nebula",
+      "f": "disc-magentaautumn-itch-io-universal-truth",
       "g": "oldsite"
     },
     {
@@ -409,31 +517,11 @@
       "g": "oldsite"
     },
     {
-      "f": "itchio",
-      "g": "disc-magentaautumn-itch-io-universal-truth"
-    },
-    {
-      "f": "disc-magentaautumn-itch-io-universal-truth",
-      "g": "oldsite"
-    },
-    {
       "f": "github",
-      "g": "disc-github-com-DavidKozdra-davidkozdra-com"
+      "g": "disc-github-com-DavidKozdra-PasswordValut"
     },
     {
-      "f": "disc-github-com-DavidKozdra-davidkozdra-com",
-      "g": "main"
-    },
-    {
-      "f": "disc-github-com-DavidKozdra-davidkozdra-com",
-      "g": "oldsite"
-    },
-    {
-      "f": "github",
-      "g": "disc-github-com-DavidKozdra-GitPulse"
-    },
-    {
-      "f": "disc-github-com-DavidKozdra-GitPulse",
+      "f": "disc-github-com-DavidKozdra-PasswordValut",
       "g": "oldsite"
     },
     {
@@ -442,14 +530,6 @@
     },
     {
       "f": "disc-github-com-DamienJK-Pocket--Chiropractor",
-      "g": "oldsite"
-    },
-    {
-      "f": "github",
-      "g": "disc-github-com-DavidKozdra-PasswordValut"
-    },
-    {
-      "f": "disc-github-com-DavidKozdra-PasswordValut",
       "g": "oldsite"
     }
   ]
